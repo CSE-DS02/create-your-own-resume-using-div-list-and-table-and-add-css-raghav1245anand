@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Netflix Clone</title>
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background:#141414;
+    color:#fff;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:70px;
+    display:flex;
+    gap: 30px;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    background:linear-gradient(to bottom,rgba(0,0,0,.8),transparent);
+    z-index:1000;
+    
+}
+.logo{
+    color:#e50914;
+    font-size:26px;
+    font-weight:bold;
+}
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+.nav-left ul{
+    list-style:none;
+    display:flex;
+    gap:18px;
+    font-size:14px;
+}
+.nav-left li{
+    cursor:pointer;
+}
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+.icon{
+    font-size:18px;
+    cursor:pointer;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+.profile img{
+    width:32px;
+    border-radius:4px;
+}
+
+/* HERO */
+.hero{
+    height:95vh;
+    background:
+      linear-gradient(to top,#141414,transparent),
+      url("The-Sandman-Poster-All-Cast.jpg");
+    background-size:cover;
+    background-position:center;
+    padding:220px 50px;
+}
+.hero h1{
+    font-size:60px;
+}
+.hero p{
+    max-width:500px;
+    margin:20px 0;
+    line-height:1.5;
+}
+.hero button{
+    padding:10px 25px;
+    font-size:16px;
+    border:none;
+    margin-right:10px;
+    cursor:pointer;
+    border-radius:4px;
+}
+.play{
+    background:#fff;
+}
+.info{
+    background:rgba(109,109,110,.7);
+    color:#fff;
+}
+
+/* SECTIONS */
+.section{
+    padding:20px 0 0 50px;
+    position:relative;
+}
+.section h2{
+    margin-bottom:12px;
+}
+
+/* FADE EFFECT */
+.section::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top:0;
+    width:80px;
+    height:100%;
+    background:linear-gradient(to right,transparent,#141414);
+    pointer-events:none;
+}
+
+/* ROW */
+.row{
+    display:flex;
+    gap:12px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding-bottom:20px;
+}
+.row::-webkit-scrollbar{
+    height:6px;
+}
+.row::-webkit-scrollbar-thumb{
+    background:#555;
+    border-radius:10px;
+}
+
+/* CARD */
+.card{
+    min-width:260px;
+    transition:transform 0.3s;
+}
+.card img{
+    width:100%;
+    height:145px;
+    object-fit:contain;
+    background:#000;
+    border-radius:6px;
+}
+.card:hover{
+    transform:scale(1.15);
+    z-index:10;
+}
+
+/* FOOTER */
+.footer{
+    background:#000;
+    color:#757575;
+    padding:50px;
+    margin-top:50px;
+    font-size:14px;
+}
+.footer p{
+    margin-bottom:20px;
+}
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+.footer-links ul{
+    list-style:none;
+}
+.footer-links li{
+    margin-bottom:12px;
+    cursor:pointer;
+}
+.footer-links li:hover{
+    text-decoration:underline;
+}
+.copyright{
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo">NETFLIX</div>
+        <ul>
+            <li>Home</li>
+            <li>TV Shows</li>
+            <li>Movies</li>
+            <li>New & Popular</li>
+            <li>My List</li>
+            <li>Browse by Languages</li>
+        </ul>
+    </div>
+
+    <div class="nav-right">
+        <span class="icon">🔍</span>
+        <span>Children</span>
+        <span class="icon">🔔</span>
+        <div class="profile">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png">
+            <span>▼</span>
+        </div>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>The Sandman</h1>
+    <p>When the Sandman escapes captivity, he sets about restoring order to his realm.</p>
+    <button class="play">▶ Play</button>
+    <button class="info">ℹ More Info</button>
+</div>
+
+<!-- SECTIONS -->
+<div class="section">
+    <h2>Web Series dubbed in Hindi</h2>
+    <div class="row">
+    <div class="card"><img src="https://media.assettype.com/analyticsinsight%2F2025-11-27%2Fzscpbvxd%2FStranger-Things-Finale-Premiere-Disrupted-by-Unexpected-Netflix-Outage.jpg"></div>
+    <div class="card"><img src="https://images-cdn2.welcomesoftware.com/assets/Wednesday_Season_2.jpg/Zz01M2Y1YWFiNjZlM2IxMWYwYTEyMDhlOTQ5YTAyYzQzZA==?width=768&height=430"></div>
+    <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwwlfzrNA316N8EVOlnTT0DFABCqUXl9Gtmg&s"></div>
+    <div class="card"><img src="https://geekoutpost.com/wp-content/uploads/2022/02/all_of_us_are_dead_review_feat.jpg"></div>
+    <div class="card"><img src="https://ntvb.tmsimg.com/assets/p18828973_b_h10_aa.jpg?w=1280&h=720"></div>
+    <div class="card"><img src="https://images.ctfassets.net/4cd45et68cgf/3BJQrujAXLeXXsWXnolmvB/28845a87ecb25a0609c2e9faec57736c/EN_SQdGame_Main_PlayGround_Horizontal_RGB_PRE.jpg"></div>
+    <div class="card"><img src="https://ntvb.tmsimg.com/assets/p10700229_b_h10_aa.jpg?w=960&h=540"></div>
+    <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSs-0wU_nSYZN_dDvtiT3C00G7YMTlr7NqRA&s"></div>
+    <div class="card"><img src="https://static0.colliderimages.com/wordpress/wp-content/uploads/2021/11/locke-and-key-s2-breaking-down-keys.jpg"></div>
+    <div class="card"><img src="https://images.lifestyleasia.com/wp-content/uploads/sites/7/2024/06/12102934/Untitled-design-2024-06-12T102434.712-1600x900.jpg"></div>
+    <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0_KyFA4XfmHrP15tIe1S7p7s3w79j9pkBKw&s"></div>
+    <div class="card"><img src="https://wallpapers.com/images/featured/lucifer-devil-vbu9s0mttfzc9ra7.jpg"></div>
+    <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe5wB8RjVMSOSrNTQA1A0_fDKuh4i31ohSZQ&s"></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Indian Blockbuster</h2>
+    <div class="row">
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7IqAz_s6Q623Gf9Kh_44i-Hz1M5u5Xt-A-w&s"></div>
+        <div class="card"><img src="https://images.hindustantimes.com/img/2024/08/17/1600x900/Kalki_2898_AD_OTT_release_1723868283514_1723868283753.jpg"></div>
+        <div class="card"><img src="https://static.punjabkesari.in/multimedia/2024_12image_12_29_251872764pushpa.jpg"></div>
+        <div class="card"><img src="https://img.onmanorama.com/content/dam/mm/en/entertainment/entertainment-news/images/2023/12/4/animal.jpg"></div>
+        <div class="card"><img src="https://goyahills.com/wp-content/uploads/2025/09/Varsh.webp"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfsi4mqVFqcZFu7c0Wt2Pf0-TO9tQykXYoA&s"></div>
+        <div class="card"><img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00394804-kqtygjrnmv-landscape.jpg"></div>
+        <div class="card"><img src="https://img-cdn.publive.online/fit-in/1200x675/filters:format(webp)/socialketchup/media/media_files/uaE4UL5FevfFubhWNllV.jpg"></div>
+        <div class="card"><img src="https://imageio.forbes.com/specials-images/imageserve/623df1058314a8ade3b2e217/RRR/0x0.jpg?crop=1372,772,x0,y547,safe&height=400&width=711&fit=bounds"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7-ubYILGT-rON4osLjjPVR3wfO0zdQm_eQ&s"></div>
+        <div class="card"><img src="https://www.jagranimages.com/images/newimg/07102023/07_10_2023-leo_23549793.webp"></div>
+        <div class="card"><img src="https://resize.indiatvnews.com/en/centered/newbucket/1200_675/2025/08/file-image-2025-08-04t132712-1754294609.webp"></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Horror Movies</h2>
+    <div class="row">
+        <div class="card"><img src="https://panoramastudios.in/wp-content/uploads/2024/06/Shaitan-Poster.jpg"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD36DGFTvMJUaIGWDd8G82Ge0zxHe2kl1gew&s"></div>
+        <div class="card"><img src="https://static.wixstatic.com/media/934f16_8ad28f5c9a9d44b78d1a15d1da9d643c~mv2.jpg/v1/fill/w_1000,h_563,al_c,q_85,usm_0.66_1.00_0.01/934f16_8ad28f5c9a9d44b78d1a15d1da9d643c~mv2.jpg"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXeoGp-ymyPayvUjDhdhFcjQ8EhtJiJVNQw&s"></div>
+        <div class="card"><img src="https://occ-0-768-769.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbfFYr31tO5nodmdGwl7ENSrv-T01rqmgZwH6tiAuBsJvHOkHNZ0sSLS1T3AcQ83oBMOmk_cz1XmQuH7x7T3r8Wpz9tP.jpg?r=065"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbMnzcoLa8K4Lyh4X7ndME1U6ia_-kSa8QQ&s"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQApP0EPueZyGjqwfXz3qBwsmN0cw8Jd2QSkA&s"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBsLnGV6YOD_F_HI9mGGOevRf7qu5lHu_H1w&s"></div>
+        <div class="card"><img src="https://img.theweek.in/content/dam/week/news/entertainment/2017/august/annabelle-creation-poster.jpg"></div>
+        <div class="card"><img src="https://m.media-amazon.com/images/S/pv-target-images/5a7b742b18a20233b679fdf5bea468bf8c92fbc434225d27b689912f67b6a064.jpg"></div>
+        <div class="card"><img src="https://m.media-amazon.com/images/S/pv-target-images/c8ec6ff8525878e36290816b51e65395e1a9ddd1267b3c0d12f68132e84a29fa.jpg"></div>
+        <div class="card"><img src="https://wallpapers.com/images/featured/the-conjuring-j4tcp9shvx7dk262.jpg"></div>
+        
+    </div>
+</div>
+
+<div class="section">
+    <h2>Comedies Movies</h2>
+    <div class="row">
+        <div class="card"><img src="https://img.etimg.com/thumb/width-1600,height-900,imgsize-56460,resizemode-75,msid-125199666/magazines/panache/jolly-llb-3-ott-release-where-and-when-will-akshay-kumar-arshad-warsis-courtroom-drama-stream-online.jpg"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx-xKPclsR6-D9tuOpKR11DgQLDuxYvhTFhw&s"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm41RJMETOUd6EpI1B8kv4AlRVdaALGozcyw&s"></div>
+        <div class="card"><img src="https://images.ottplay.com/images/big/khel-khel-mein-1724993293.jpeg?width=1200&height=675&quality=50&impolicy=ottplay-202410&format=webp"></div>
+        <div class="card"><img src="https://static.iwmbuzz.com/wp-content/uploads/2023/06/10-years-of-fukrey-iwmbuzz-revisits-the-movie.jpg"></div>
+        <div class="card"><img src="https://xstreamcp-assets-msp.streamready.in/assets/EROSNOW/MOVIE/6822b0fbb3832645ca656d7c/images/LANDSCAPE_169/GOLMAAL_3_1280x720.jpg"></div>
+        <div class="card"><img src="https://images.etnownews.com/thumb/msid-151801289,updatedat-1749188505302,width-1280,height-720,resizemode-75/151801289.jpg"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4OMcTpC9L873wg-jjUT5_J1fQ88N0W2G8lA&s"></div>
+        <div class="card"><img src="https://m.media-amazon.com/images/S/pv-target-images/9028a3f95f27ec8df26fc6caa2251f83e6fa9f2b96494a3cebe833153d8d690f.jpg"></div>
+        <div class="card"><img src="https://img.youtube.com/vi/yKIK45eELpc/mqdefault.jpg"></div>
+        <div class="card"><img src="https://images.moneycontrol.com/static-mcnews/2025/07/20250719121239_Son-of-Sardaar-2-postponed.jpg?impolicy=website&width=770&height=431"></div>
+        <div class="card"><img src="https://img.airtel.tv/unsafe/fit-in/1600x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/HOTSTAR_DTH/MOVIE/690de7e0365a9d4e7af83776/images/LANDSCAPE_169/388284-h?o=production"></div>
+        
+    </div>
+</div>
+
+<div class="section">
+    <h2>Action Movies</h2>
+    <div class="row">
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGu8iOhwGRqsmKy9FIKKgLzWG0eCm7lv7vNg&s"></div>
+        <div class="card"><img src="https://img.republicworld.com/all_images/bollywood-movie-war-2-releasing-on-ott-platform-netflix-starrer-hrithik-roshan-kiara-advani-jr-ntr-film-1759946679299-16_9.webp?q=75&format=webp"></div>
+        <div class="card"><img src="https://filmygyan.co/wp-content/uploads/2024/06/et00322647-vchevzeabu-landscape.jpg"></div>
+        <div class="card"><img src="https://cdn.123telugu.com/content/wp-content/uploads/2025/10/og-8.webp"></div>
+        <div class="card"><img src="https://img.airtel.tv/unsafe/fit-in/1600x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/AHA/MOVIE/67b78582acbf6f2c99f81298/images/LANDSCAPE_169/0-16x9.jpg?o=production"></div>
+        <div class="card"><img src="https://images.moneycontrol.com/static-mcnews/2025/04/20250416104219_Suriya-film-Retro.jpg?impolicy=website&width=770&height=431"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAkrWaaSa3Su8kEsQP3l_kZlQ6AJiCKPuWLw&s"></div>
+        <div class="card"><img src="https://images.hindustantimes.com/tech/img/2024/11/29/1600x900/Amaran_OTT_release_1732710735411_1732851536549.jpg"></div>
+        <div class="card"><img src="https://images.moneycontrol.com/static-mcnews/2025/01/20250115142615_Baaghi-4.jpg?impolicy=website&width=770&height=431"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9FxL2r3MXmXoeOw5_Wb258svR6rXV9ERgZg&s"></div>
+        <div class="card"><img src="https://i.ytimg.com/vi/6amIq_mP4xM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDkJZzueRSUASfCiZvoySlHKgGzNA"></div>
+        <div class="card"><img src="https://substackcdn.com/image/fetch/$s_!sfqW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F062cf04d-6cd6-4079-9a24-24a8ec93bb35_1280x640.avif"></div>
+        
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>Questions? Call 000-800-919-1694</p>
+
+    <div class="footer-links">
+        <ul>
+            <li>FAQ</li>
+            <li>Investor Relations</li>
+            <li>Privacy</li>
+            <li>Speed Test</li>
+        </ul>
+        <ul>
+            <li>Help Centre</li>
+            <li>Jobs</li>
+            <li>Cookie Preferences</li>
+            <li>Legal Notices</li>
+        </ul>
+        <ul>
+            <li>Account</li>
+            <li>Ways to Watch</li>
+            <li>Corporate Information</li>
+            <li>Only on Netflix</li>
+        </ul>
+        <ul>
+            <li>Media Centre</li>
+            <li>Terms of Use</li>
+            <li>Contact Us</li>
+        </ul>
+    </div>
+
+    <p class="copyright">Netflix India</p>
+</footer>
+
+</body>
+</html>
+
+dfhdfg
